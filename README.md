@@ -1,3 +1,6 @@
+# UPD (2026) - the library is unstable and shouldn't be used in the production. Developed in 2022, lol
+
+
 # (!!!UNSTABLE!!!)
 ProtonEngine - библиотека для разработки многопользовательских игр на Unity.
 
